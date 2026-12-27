@@ -15,10 +15,6 @@
         packages = with pkgs; [
           platformio
           clang-tools
-
-          vscode-langservers-extracted
-          typescript-language-server
- 
         ];
       };
     };
